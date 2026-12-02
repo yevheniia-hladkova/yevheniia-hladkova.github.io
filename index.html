@@ -1,0 +1,433 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yevheniia Hladkova — Employée de commerce</title>
+<meta name="description" content="Portfolio de Yevheniia Hladkova, employée de commerce CFC en formation au CPNE — gestion, finances, vente, achats, marketing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <button class="dd-btn icon-only" id="clientBtn" aria-label="Espace client" title="Espace client">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+    </button>
+    <div class="tools">
+      <!-- Language picker -->
+      <div class="dd" id="langDD">
+        <button class="dd-btn" aria-haspopup="true" aria-expanded="false" aria-label="Language">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>
+          <span id="langCur">FR</span>
+          <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="dd-menu" role="menu">
+          <button role="menuitem" data-lang="fr"><span>Français</span><small>FR</small></button>
+          <button role="menuitem" data-lang="en"><span>English</span><small>EN</small></button>
+          <button role="menuitem" data-lang="de"><span>Deutsch</span><small>DE</small></button>
+          <button role="menuitem" data-lang="uk"><span>Українська</span><small>UA</small></button>
+          <button role="menuitem" data-lang="ru"><span>Русский</span><small>RU</small></button>
+        </div>
+      </div>
+
+
+      <!-- Quick navigation -->
+      <div class="dd" id="navDD">
+        <button class="dd-btn dd-btn-dark" aria-haspopup="true" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <span data-i18n="menu">Menu</span>
+        </button>
+        <nav class="dd-menu nav-menu" role="menu">
+          <a href="#about" data-i18n="nav_about">Profil</a>
+          <a href="#projects" data-i18n="nav_projects">Projets</a>
+          <a href="#writing" data-i18n="nav_writing">Articles</a>
+          <a href="#skills" data-i18n="nav_skills">Compétences</a>
+          <a href="#path" data-i18n="nav_path">Parcours</a>
+          <a href="#contact" data-i18n="nav_contact">Contact</a>
+          <a href="cv/Yevheniia-Hladkova-CV-fr.pdf" class="cv-link nav-cv" download><span data-i18n="hero_cv">Télécharger mon CV</span> ↓</a>
+        </nav>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow" data-i18n="hero_eyebrow">Employée de commerce CFC + Maturité professionnelle · 3<sup>e</sup> année</p>
+        <h1>Yevheniia Hladkova</h1>
+        <p class="lead" data-i18n="hero_lead">Je relie les chiffres, les clients et l'organisation pour aider une entreprise à mieux fonctionner — de la comptabilité à la vente, en passant par les achats, le marketing et les RH.</p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary" data-i18n="hero_cta1">Voir mes projets</a>
+          <a href="cv/Yevheniia-Hladkova-CV-fr.pdf" class="btn btn-ghost cv-link" download><span data-i18n="hero_cv">Télécharger mon CV</span> <small class="btn-note">PDF</small></a>
+          <a href="https://www.linkedin.com/in/yevheniia-hladkova-b1a49743b/" class="btn btn-icon" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75V21h-4z"/></svg></a>
+        </div>
+        <ul class="facts">
+          <li><strong>5</strong><span data-i18n="fact1">départements pratiqués</span></li>
+          <li><strong>3&times;</strong><span data-i18n="fact2">responsable de département</span></li>
+          <li><strong>5</strong><span data-i18n="fact3">langues parlées</span></li>
+        </ul>
+      </div>
+      <div class="hero-photo">
+        <img src="img/photo.webp" alt="Yevheniia Hladkova" width="1067" height="1280">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="wrap grid-2">
+      <h2 class="section-title" data-i18n="about_title">Profil</h2>
+      <div class="prose">
+        <p data-i18n="about_p1">Je suis en troisième année d'apprentissage d'employée de commerce CFC avec maturité professionnelle au CPNE, à Neuchâtel. Dans l'entreprise d'école Practime, j'ai travaillé dans cinq départements — marketing, comptabilité, vente, achats et RH/secrétariat — dont trois en tant que responsable de département.</p>
+        <p data-i18n="about_p2">Ce qui me motive : la relation client, la gestion administrative et le travail structuré. J'aime partir des données pour comprendre un problème, puis proposer des actions concrètes et mesurables.</p>
+        <p data-i18n="about_p3">Je souhaite continuer à développer mes compétences, prendre davantage de responsabilités et, à terme, créer ma propre activité.</p>
+
+        <h3 class="sub-title interests-title" data-i18n="int_title">Centres d'intérêt</h3>
+        <ul class="interests">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="14.5" cy="4" r="2"/><path d="M8 21l3-6 3 2v5M6 12l3-4 4 1 2 3 3 1M11 15l-1-5"/></svg>
+            <div><b data-i18n="int1_t">Athlétisme</b><span data-i18n="int1_d">Entraînements réguliers.</span></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></svg>
+            <div><b data-i18n="int2_t">Création de contenu</b><span data-i18n="int2_d">Réseaux sociaux, visuels sur Canva, montage vidéo sur Shotcut.</span></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>
+            <div><b data-i18n="int3_t">Écriture</b><span data-i18n="int3_d">Articles d'opinion sur Medium, publiés en français, anglais et allemand.</span></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section section-alt">
+    <div class="wrap">
+      <h2 class="section-title" data-i18n="proj_title">Projets</h2>
+      <article class="project" id="tip">
+        <div class="project-head">
+          <span class="project-tag" data-i18n="p0_tag">TIP · Travail interdisciplinaire · 2026–2027</span>
+          <h3>Saint-Valentin artisanale</h3>
+          <p class="project-quote"><span data-i18n="tip_slogan">« On ne vend pas de produits, on vend des possibilités ! »</span><small data-i18n="tip_slogan_l">Slogan de l'événement — de ma création</small></p>
+          <ul class="kpi kpi-grid">
+            <li><strong>32</strong><span data-i18n="tip_f1">réponses au sondage, analysées dans Excel</span></li>
+            <li><strong>6</strong><span data-i18n="tip_f2">artisans contactés par e-mail et téléphone</span></li>
+            <li><strong>≈12'000</strong><span data-i18n="tip_f3">abonnés touchés via un partenariat Instagram gratuit</span></li>
+            <li><strong>2</strong><span data-i18n="tip_f4">scénarios financiers avec seuil de rentabilité</span></li>
+          </ul>
+        </div>
+        <dl class="project-body">
+          <dt data-i18n="l_context">Contexte</dt>
+          <dd><span data-i18n="tip_p1">Six stands d'artisans (bijoux, bougies, cartes, bonbons, chocolats, pâtisserie) pendant le week-end du 13–14 février 2027 à La Bourdonnière, au Locle — « capitale mondiale de la St-Valentin ». Pour attirer un public plus large, j'ai ajouté une idée qui n'existe nulle part ailleurs dans le canton : des séances de speed-dating le soir.</span> <em class="project-note" data-i18n="tip_note">Projet scolaire : l'événement est planifié de manière réaliste, avec de vrais contacts, mais n'est pas organisé réellement.</em></dd>
+          <dt data-i18n="tip_q_label">Problématique</dt>
+          <dd class="dd-plain" data-i18n="tip_q">« Comment un concept store temporaire pour la Saint-Valentin peut-il aider les artisans du canton de Neuchâtel à vendre leurs produits et à se faire connaître ? »</dd>
+          <dt data-i18n="tip_do_title">Ce que j'ai réalisé</dt>
+          <dd class="dd-plain">
+            <ul class="proj-list">
+              <li><b data-i18n="tip_c1_t">Étude de marché</b> <span data-i18n="tip_c1_d">Sondage, analyse SWOT, interview d'une future exposante et comparaison avec les événements existants dans la région.</span></li>
+              <li><b data-i18n="tip_c2_t">Organisation</b> <span data-i18n="tip_c2_d">Rétroplanning, choix du lieu, recherche d'une bénévole, répartition des tâches et plan B en cas d'imprévu.</span></li>
+              <li><b data-i18n="tip_c3_t">Marketing</b> <span data-i18n="tip_c3_d">Marketing-mix (4P), positionnement, logo, posts et stories Instagram, affiche A3, posts en collaboration avec les artisans.</span></li>
+              <li><b data-i18n="tip_c4_t">Finances</b> <span data-i18n="tip_c4_d">Budget des charges, compte de résultat en scénario optimiste et prudent, calcul du prix maximal de location pour rester rentable.</span></li>
+              <li><b data-i18n="tip_c5_t">Aspects légaux</b> <span data-i18n="tip_c5_d">Choix de la forme juridique (association, art. 60 ss CC), autorisation de manifestation auprès du SCAV, délais et responsabilités.</span></li>
+              <li><b data-i18n="tip_c6_t">Risques</b> <span data-i18n="tip_c6_d">Analyse des risques (désistements, hygiène, météo, fréquentation) avec une solution concrète pour chacun.</span></li>
+            </ul>
+          </dd>
+        </dl>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <span class="project-tag" data-i18n="p1_tag">Vente · Finances · Projet transversal</span>
+          <h3 data-i18n="p1_t">Practime — retour à la rentabilité</h3>
+          <div class="kpi"><strong data-i18n="p1_kpi">2,5 mois</strong><span data-i18n="p1_kpi_l">pour éliminer les pertes et redevenir rentable</span></div>
+        </div>
+        <dl class="project-body">
+          <dt data-i18n="l_context">Contexte</dt>
+          <dd data-i18n="p1_c">L'entreprise d'école faisait face à une baisse de liquidités. Un projet d'augmentation du chiffre d'affaires a été lancé entre les départements RH, vente, achats, comptabilité et marketing pour trouver l'origine des pertes.</dd>
+          <dt data-i18n="l_role">Mon rôle</dt>
+          <dd data-i18n="p1_r">Analyse des habitudes d'achat des clients : achats en volume, produits coûteux, articles qui se vendent peu. Identification des produits à faible rotation et mise en place d'actions promotionnelles ciblées pour ces produits et pour les clients peu fréquents.</dd>
+          <dt data-i18n="l_result">Résultat</dt>
+          <dd data-i18n="p1_res">Les pertes ont été entièrement éliminées et l'entreprise est redevenue rentable en deux mois et demi.</dd>
+        </dl>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <span class="project-tag" data-i18n="p5_tag">IA · Automatisation · Éducation</span>
+          <h3 data-i18n="p5_t">Bot Telegram de révision avec IA</h3>
+          <a class="project-link" href="https://t.me/zazachechett_bot" target="_blank" rel="noopener">@zazachechett_bot ↗</a>
+          <div class="kpi"><strong>24/7</strong><span data-i18n="p5_kpi_l">en ligne depuis novembre 2026, pour toutes les matières</span></div>
+        </div>
+        <dl class="project-body">
+          <dt data-i18n="l_context">Contexte</dt>
+          <dd data-i18n="p5_c">Projet personnel, novembre 2026 : un assistant de révision pour les élèves et étudiants qui préparent des tests et des examens.</dd>
+          <dt data-i18n="l_role">Mon rôle</dt>
+          <dd data-i18n="p5_r">J'ai défini le concept et les fonctionnalités, puis j'ai créé le bot en Python avec l'aide de l'IA (Claude) et je l'ai mis en ligne. L'élève envoie ses propres cours — PDF, Word ou photos du cahier — et le bot prépare des quiz avec une explication pour chaque réponse, un test sur ses erreurs, des fiches de mémorisation et un résumé. Il explique aussi les sujets, suit les progrès et les points faibles, et compte les jours avant le test. Les réponses sont générées par Google Gemini.</dd>
+          <dt data-i18n="l_result">Résultat</dt>
+          <dd data-i18n="p5_res">Un bot fonctionnel, en ligne 24 h/24 sur un hébergement gratuit, où chaque utilisateur a ses propres matières et résultats.</dd>
+        </dl>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <span class="project-tag" data-i18n="p4_tag">Finance · Conseil en placement · Équipe</span>
+          <h3 data-i18n="p4_t">Portefeuille de placement pour une cliente</h3>
+          <div class="kpi"><strong>CHF 100'000</strong><span data-i18n="p4_kpi_l">répartis selon un profil d'investissement défensif</span></div>
+        </div>
+        <dl class="project-body">
+          <dt data-i18n="l_context">Contexte</dt>
+          <dd data-i18n="p4_c">Cours d'économie et droit (maturité professionnelle), en équipe de trois. Notre cliente fictive, Sophie, est entrepreneure avec des revenus irréguliers. Elle dispose de CHF 100'000, sans dettes, et souhaite investir à moyen et long terme tout en gardant une réserve de sécurité.</dd>
+          <dt data-i18n="l_role">Mon rôle</dt>
+          <dd>
+            <span data-i18n="p4_r">Analyse de son profil (défensif, tolérance au risque faible à moyenne, besoin de liquidités), construction du portefeuille, comparaison de la volatilité de trois actions suisses — Nestlé, Roche et Zurich Insurance — et achat simulé de 115 actions pour environ CHF 19'800. Présentation de trois conseils : garder une réserve, investir progressivement, confier la gestion à un professionnel.</span>
+            <div class="alloc" aria-label="Répartition du portefeuille">
+              <div class="alloc-bar">
+                <span style="flex:15" class="a1"></span><span style="flex:60" class="a2"></span><span style="flex:20" class="a3"></span><span style="flex:5" class="a4"></span>
+              </div>
+              <ul class="alloc-legend">
+                <li><i class="a1"></i><span data-i18n="al_liq">Liquidités</span> <b>15%</b></li>
+                <li><i class="a2"></i><span data-i18n="al_obl">Obligations de caisse</span> <b>60%</b></li>
+                <li><i class="a3"></i><span data-i18n="al_act">Actions</span> <b>20%</b></li>
+                <li><i class="a4"></i><span data-i18n="al_alt">Placements alternatifs</span> <b>5%</b></li>
+              </ul>
+            </div>
+          </dd>
+          <dt data-i18n="l_result">Résultat</dt>
+          <dd data-i18n="p4_res">Un portefeuille équilibré qui répond à ses besoins de sécurité, de simplicité et de liquidité, avec une part d'actions contrôlée pour la croissance à long terme.</dd>
+        </dl>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <span class="project-tag" data-i18n="p2_tag">Stratégie · Budget · Événementiel</span>
+          <h3 data-i18n="p2_t">Bioflair — conquérir de nouveaux clients</h3>
+          <div class="kpi"><strong>CHF 3'370.60</strong><span data-i18n="p2_kpi_l">budget géré, environ 12 heures de travail</span></div>
+        </div>
+        <dl class="project-body">
+          <dt data-i18n="l_context">Contexte</dt>
+          <dd data-i18n="p2_c">Projet scolaire autour de Bioflair, une entreprise fictive de livraison de produits biologiques qui souhaite élargir sa clientèle : familles, expatriés et personnes âgées.</dd>
+          <dt data-i18n="l_role">Mon rôle</dt>
+          <dd data-i18n="p2_r">Analyse des trois cibles selon des critères géographiques, démographiques et personnels. Conception de quatre actions de communication : campagnes digitales, mini-application, dégustations en entreprise et affiches bilingues. Organisation d'un événement complet : visite de ferme, présentation des produits, repas local et activités interculturelles, avec calcul des coûts et du temps.</dd>
+          <dt data-i18n="l_result">Résultat</dt>
+          <dd data-i18n="p2_res">Une stratégie claire et chiffrée pour attirer de nouveaux clients, avec une communication adaptée à chaque cible.</dd>
+        </dl>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <span class="project-tag" data-i18n="p3_tag">Business model · Durabilité · Pitch</span>
+          <h3 data-i18n="p3_t">Sport Beauty — EntrepreneurSkills 2026</h3>
+          <div class="kpi"><strong data-i18n="p3_kpi">ODD 12</strong><span data-i18n="p3_kpi_l">concept d'économie circulaire présenté devant un jury</span></div>
+        </div>
+        <dl class="project-body">
+          <dt data-i18n="l_context">Contexte</dt>
+          <dd data-i18n="p3_c">Le défi : imaginer une idée d'entreprise qui favorise l'économie circulaire. Notre étude a révélé un besoin réel : le maquillage classique ne tient pas pendant le sport, et les produits waterproof contiennent souvent des substances nocives.</dd>
+          <dt data-i18n="l_role">Mon rôle</dt>
+          <dd data-i18n="p3_r">Développement en équipe d'une ligne de cosmétiques bio pour sportifs, résistants à l'eau et à la sueur, avec emballages réutilisables. Construction du business model : vente en ligne, collaborations avec des clubs sportifs, programme de dépôt des emballages contre bon d'achat. Pitch professionnel selon la méthode Kawasaki.</dd>
+          <dt data-i18n="l_result">Résultat</dt>
+          <dd data-i18n="p3_res">Un business model logique et réalisable, une proposition de valeur distincte dans le secteur cosmétique et un pitch convaincant devant le jury.</dd>
+        </dl>
+      </article>
+    </div>
+  </section>
+
+  <!-- PUBLICATIONS -->
+  <section id="writing" class="section">
+    <div class="wrap">
+      <div class="pub-head">
+        <h2 class="section-title" data-i18n="pub_title">Articles</h2>
+        <a class="pub-all" href="https://medium.com/@zenyglagkova" target="_blank" rel="noopener"><span data-i18n="pub_all">Tous mes articles sur Medium</span> →</a>
+      </div>
+      <p class="pub-lead" data-i18n="pub_lead">J'écris des articles d'opinion sur l'économie, le marketing et la société — chacun publié en plusieurs langues.</p>
+      <div class="pubs">
+        <article class="pub">
+          <span class="pub-meta"><span data-i18n="pub_topic1">Consommation · Économie</span> · 2026</span>
+          <h3 data-i18n="pub1_t">Faut-il interdire Shein, le site de fast fashion ?</h3>
+          <div class="pub-links">
+            <a href="https://medium.com/@zenyglagkova/faut-il-interdire-shein-le-site-de-fast-fashion-c9ebe01563a3" target="_blank" rel="noopener">FR</a>
+            <a href="https://medium.com/@zenyglagkova/should-shein-the-fast-fashion-website-be-banned-543fd48ab397" target="_blank" rel="noopener">EN</a>
+            <a href="https://medium.com/@zenyglagkova/sollte-die-fast-fashion-website-shein-verboten-werden-e93ce03ec41f" target="_blank" rel="noopener">DE</a>
+          </div>
+        </article>
+        <article class="pub">
+          <span class="pub-meta"><span data-i18n="pub_topic2">Marketing</span> · 2026</span>
+          <h3 data-i18n="pub2_t">Le dieu du marketing n'existe pas. Et voici pourquoi Apple le prouve.</h3>
+          <div class="pub-links">
+            <a href="https://medium.com/@zenyglagkova/le-dieu-du-marketing-nexiste-pas-et-voici-pourquoi-apple-le-prouve-011a350d8398" target="_blank" rel="noopener">FR</a>
+            <a href="https://medium.com/@zenyglagkova/the-god-of-marketing-doesnt-exist-and-here-s-why-apple-proves-it-4e78137b9742" target="_blank" rel="noopener">EN</a>
+          </div>
+        </article>
+        <article class="pub">
+          <span class="pub-meta"><span data-i18n="pub_topic3">Société · Droits humains</span> · 2026</span>
+          <h3 data-i18n="pub3_t">Les femmes afghanes et les talibans : une oppression politique, non religieuse</h3>
+          <div class="pub-links">
+            <a href="https://medium.com/@zenyglagkova/les-femmes-afghanes-et-les-talibans-une-oppression-politique-non-religieuse-9fc5b8dceebc" target="_blank" rel="noopener">FR</a>
+            <a href="https://medium.com/@zenyglagkova/afghan-women-and-the-taliban-political-not-religious-oppression-8fb4225b49d1" target="_blank" rel="noopener">EN</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section section-alt">
+    <div class="wrap">
+      <h2 class="section-title" data-i18n="skills_title">Compétences</h2>
+      <div class="skills">
+        <article class="skill">
+          <h3 data-i18n="sk1_t">Gestion & administration</h3>
+          <p data-i18n="sk1_d">Communication professionnelle par e-mail, transmission des demandes de clients, fournisseurs et collègues, planification et suivi de projets.</p>
+        </article>
+        <article class="skill">
+          <h3 data-i18n="sk2_t">Comptabilité & finances</h3>
+          <p data-i18n="sk2_d">Écritures comptables, bilan et compte de résultat, vérification des relevés de compte, notions d'évaluation financière, de taux d'intérêt et de crédits.</p>
+        </article>
+        <article class="skill">
+          <h3 data-i18n="sk3_t">Vente & relation client</h3>
+          <p data-i18n="sk3_d">Accueil et conseil, communication téléphonique, traitement des commandes dans le logiciel, analyse des clients.</p>
+        </article>
+        <article class="skill">
+          <h3 data-i18n="sk4_t">Achats & fournisseurs</h3>
+          <p data-i18n="sk4_d">Achats par téléphone et par e-mail, visioconférences avec les fournisseurs, vérification des factures.</p>
+        </article>
+        <article class="skill">
+          <h3 data-i18n="sk5_t">Marketing & communication</h3>
+          <p data-i18n="sk5_d">Création de contenu pour Instagram, analyse du public cible, campagnes digitales, organisation d'événements.</p>
+        </article>
+        <article class="skill">
+          <h3 data-i18n="sk6_t">Leadership & travail d'équipe</h3>
+          <p data-i18n="sk6_d">Direction de trois départements, coordination de projets entre services, présentation devant un jury.</p>
+        </article>
+      </div>
+
+      <div class="subgrid">
+        <div>
+          <h3 class="sub-title" data-i18n="langs_title">Langues</h3>
+          <ul class="langs">
+            <li><span data-i18n="lg_uk">Ukrainien</span><em data-i18n="lv_native">Langue maternelle</em></li>
+            <li><span data-i18n="lg_ru">Russe</span><em data-i18n="lv_native">Langue maternelle</em></li>
+            <li><span data-i18n="lg_fr">Français</span><em>C1</em></li>
+            <li><span data-i18n="lg_en">Anglais</span><em>B1</em></li>
+            <li><span data-i18n="lg_de">Allemand</span><em>B1</em></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sub-title" data-i18n="tools_label">Outils informatiques</h3>
+          <ul class="chips">
+            <li>Word</li><li>Excel</li><li>PowerPoint</li><li>Abacus</li><li>Crésus</li><li>Canva</li><li>Shotcut</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PATH -->
+  <section id="path" class="section">
+    <div class="wrap">
+      <h2 class="section-title" data-i18n="path_title">Parcours</h2>
+      <div class="path-grid">
+        <div>
+          <h3 class="sub-title" data-i18n="exp_title">Expérience — entreprise d'école Practime</h3>
+          <ol class="timeline">
+            <li>
+              <span class="tl-date" data-i18n="e1_date">Août 2026 – aujourd'hui</span>
+              <h4 data-i18n="e1_t">RH / Secrétariat — responsable de département</h4>
+              <p data-i18n="e1_d">Communication professionnelle par e-mail, application des directives de communication, transmission des demandes, planification et suivi de projets.</p>
+            </li>
+            <li>
+              <span class="tl-date" data-i18n="e2_date">Février – juin 2026</span>
+              <h4 data-i18n="e2_t">Achats — responsable de département</h4>
+              <p data-i18n="e2_d">Achats par téléphone et par e-mail, visioconférences avec les fournisseurs, vérification des factures.</p>
+            </li>
+            <li>
+              <span class="tl-date" data-i18n="e3_date">Août 2025 – février 2026</span>
+              <h4 data-i18n="e3_t">Vente — responsable de département</h4>
+              <p data-i18n="e3_d">Communication téléphonique, traitement des commandes, analyse des clients, projet d'augmentation du chiffre d'affaires avec les autres départements.</p>
+            </li>
+            <li>
+              <span class="tl-date" data-i18n="e4_date">Février – juin 2025</span>
+              <h4 data-i18n="e4_t">Comptabilité</h4>
+              <p data-i18n="e4_d">Journalisation, vérification des relevés de compte dans le logiciel.</p>
+            </li>
+            <li>
+              <span class="tl-date" data-i18n="e5_date">Août 2024 – février 2025</span>
+              <h4 data-i18n="e5_t">Marketing</h4>
+              <p data-i18n="e5_d">Création de contenu pour Instagram, analyse du public cible.</p>
+            </li>
+          </ol>
+
+          <h3 class="sub-title sub-title-gap" data-i18n="exp2_title">Activité indépendante</h3>
+          <ol class="timeline">
+            <li>
+              <span class="tl-date" data-i18n="t1_date">2025 – aujourd'hui</span>
+              <h4 data-i18n="t1_t">Mentorat — allemand et mathématiques</h4>
+              <p data-i18n="t1_d">Soutien scolaire individuel, occasionnellement : explication de la matière et exercices adaptés au niveau de chaque élève.</p>
+            </li>
+          </ol>
+        </div>
+        <div>
+          <h3 class="sub-title" data-i18n="edu_title">Formation</h3>
+          <ol class="timeline">
+            <li>
+              <span class="tl-date" data-i18n="f1_date">2024 – aujourd'hui</span>
+              <h4 data-i18n="f1_t">Employée de commerce CFC + Maturité professionnelle</h4>
+              <p>CPNE, Neuchâtel</p>
+            </li>
+            <li>
+              <span class="tl-date" data-i18n="f2_date">Scolarité obligatoire</span>
+              <h4 data-i18n="f2_t">Ukraine jusqu'en 9<sup>e</sup> HarmoS, puis 10<sup>e</sup>–11<sup>e</sup> HarmoS en Suisse</h4>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <div class="wrap grid-2">
+      <div>
+        <h2 class="section-title" data-i18n="contact_title">Contact</h2>
+        <p class="contact-lead" data-i18n="contact_lead">Ouverte aux opportunités professionnelles. N'hésitez pas à m'écrire.</p>
+      </div>
+      <ul class="contact-list">
+        <li><span data-i18n="c_email">E-mail</span><a href="mailto:yevheniia.hladkova@gmail.com">yevheniia.hladkova@gmail.com</a></li>
+        <li><span data-i18n="c_phone">Téléphone</span><a href="tel:+41765294458">+41 76 529 44 58</a></li>
+        <li><span data-i18n="c_loc">Région</span><span class="val" data-i18n="c_loc_v">Le Locle, Neuchâtel, Suisse</span></li>
+        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/yevheniia-hladkova-b1a49743b/" target="_blank" rel="noopener">Yevheniia Hladkova ↗</a></li>
+        <li><span>Medium</span><a href="https://medium.com/@zenyglagkova" target="_blank" rel="noopener">@zenyglagkova ↗</a></li>
+        <li><span>CV</span><a href="cv/Yevheniia-Hladkova-CV-fr.pdf" class="cv-link" download><span data-i18n="c_cv">Télécharger (PDF)</span> ↓</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">© 2026 Yevheniia Hladkova</div>
+</footer>
+
+<script src="i18n.js"></script>
+<script src="ui.js"></script>
+
+<!-- Client area panel (filled by client.js) -->
+<div class="cp-overlay" id="cpOverlay" hidden></div>
+<aside class="cp" id="clientPanel" aria-hidden="true" aria-labelledby="cpTitle" role="dialog">
+  <div class="cp-head">
+    <h2 id="cpTitle">Espace client</h2>
+    <button class="cp-close" id="cpClose" aria-label="Close">&times;</button>
+  </div>
+  <div class="cp-body" id="cpBody"></div>
+</aside>
+<script src="firebase-config.js"></script>
+<script src="client.js"></script>
+</body>
+</html>

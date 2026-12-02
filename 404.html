@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 — Yevheniia Hladkova</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root { --ink: #16202e; --soft: #4a5566; --muted: #7a8494; --bg: #fbfaf8; --line: #dedad3; --accent: #1e3a5f; --wine: #6b1e2e; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { min-height: 100vh; font-family: "Inter", system-ui, sans-serif; background: var(--bg); color: var(--ink); display: grid; place-items: center; padding: 32px 20px; }
+  .wrap { display: grid; grid-template-columns: 1fr 340px; gap: 72px; align-items: center; max-width: 980px; width: 100%; }
+  .eyebrow { font-size: 12.5px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+  h1 { font-family: "Source Serif 4", Georgia, serif; font-size: clamp(34px, 5vw, 52px); line-height: 1.08; letter-spacing: -.015em; margin: 14px 0 18px; }
+  p.lead { font-size: 18px; color: var(--soft); max-width: 30em; }
+  .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 32px; }
+  .btn { display: inline-block; padding: 12px 22px; border-radius: 6px; font-size: 15px; font-weight: 500; text-decoration: none; transition: background .15s, color .15s; }
+  .btn-primary { background: var(--accent); color: #fff; }
+  .btn-primary:hover { background: #142a47; }
+  .btn-ghost { border: 1px solid var(--ink); color: var(--ink); }
+  .btn-ghost:hover { background: var(--ink); color: #fff; }
+  .lang { margin-top: 40px; display: flex; gap: 6px; }
+  .lang button { font: 600 11.5px "Inter", sans-serif; letter-spacing: .05em; padding: 5px 9px; border: 1px solid var(--line); background: transparent; border-radius: 4px; color: var(--soft); cursor: pointer; }
+  .lang button.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+  /* Cash register + receipt */
+  .register { position: relative; }
+  .slot { height: 14px; background: var(--ink); border-radius: 8px; position: relative; z-index: 2; box-shadow: 0 6px 14px -6px rgba(0,0,0,.4); }
+  .paper { overflow: hidden; margin: -7px 14px 0; }
+  .receipt {
+    font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 12.5px; line-height: 1.6; color: #2b2b2b;
+    background: #fff; padding: 26px 22px 30px;
+    box-shadow: 0 10px 30px -12px rgba(22,32,46,.35);
+    transform: translateY(-100%); animation: print 2.4s steps(18, end) .4s forwards;
+    padding-bottom: 38px; position: relative; margin-bottom: 10px;
+  }
+  .receipt::after { content: ""; position: absolute; left: 0; right: 0; bottom: -10px; height: 10px;
+    background: linear-gradient(-45deg, transparent 7px, #fff 0) 0 0 / 14px 10px repeat-x, linear-gradient(45deg, transparent 7px, #fff 0) 0 0 / 14px 10px repeat-x; }
+  @keyframes print { to { transform: translateY(0); } }
+  .c { text-align: center; }
+  .shop { font-weight: 600; letter-spacing: .08em; }
+  .dash { border-top: 1px dashed #b9b9b9; margin: 10px 0; }
+  .r { display: flex; justify-content: space-between; gap: 10px; }
+  .total { font-size: 22px; font-weight: 600; margin-top: 4px; }
+  .total span:last-child { color: var(--wine); }
+  .stamp {
+    position: absolute; top: 46%; left: 50%; transform: translate(-50%, -50%) rotate(-14deg) scale(2.2); opacity: 0;
+    border: 3px solid var(--wine); color: var(--wine); font: 600 17px "Inter", sans-serif; letter-spacing: .12em; text-transform: uppercase;
+    padding: 6px 14px; border-radius: 6px; mix-blend-mode: multiply; white-space: nowrap;
+    animation: stamp .35s cubic-bezier(.2,1.6,.4,1) 3s forwards;
+  }
+  @keyframes stamp { to { opacity: .85; transform: translate(-50%, -50%) rotate(-14deg) scale(1); } }
+  .barcode { height: 38px; margin: 14px auto 4px; width: 80%;
+    background: repeating-linear-gradient(90deg, #222 0 2px, transparent 2px 4px, #222 4px 5px, transparent 5px 8px, #222 8px 11px, transparent 11px 12px, #222 12px 13px, transparent 13px 16px); }
+  .small { font-size: 11px; color: #777; }
+
+  @media (prefers-reduced-motion: reduce) { .receipt { animation: none; transform: none; } .stamp { animation: none; opacity: .85; transform: translate(-50%, -50%) rotate(-14deg); } }
+  @media (max-width: 760px) {
+    body { place-items: start center; padding: 20px 18px 40px; }
+    .wrap { grid-template-columns: 1fr; gap: 28px; }
+    .register { order: -1; max-width: 260px; margin: 0 auto; width: 100%; }
+    .receipt { font-size: 11.5px; padding: 18px 16px 30px; }
+    .total { font-size: 19px; }
+    .stamp { font-size: 14px; }
+    p.lead { font-size: 16px; }
+    .actions .btn { flex: 1 1 auto; text-align: center; }
+    .lang { margin-top: 28px; }
+  }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <div>
+      <p class="eyebrow" data-t="eyebrow">Erreur 404</p>
+      <h1 data-t="title">Cette page n'est pas au bilan.</h1>
+      <p class="lead" data-t="lead">J'ai vérifié deux fois, comme pour une écriture comptable : cette adresse n'existe pas ou a changé. Votre visite, elle, compte quand même.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="/" data-t="home">Retour à l'accueil</a>
+        <a class="btn btn-ghost" href="/#contact" data-t="contact">Me contacter</a>
+      </div>
+      <div class="lang" role="group" aria-label="Language">
+        <button data-lang="fr">FR</button><button data-lang="en">EN</button><button data-lang="de">DE</button><button data-lang="uk">UA</button><button data-lang="ru">RU</button>
+      </div>
+    </div>
+
+    <div class="register" aria-hidden="true">
+      <div class="slot"></div>
+      <div class="paper">
+        <div class="receipt">
+          <div class="c shop">Y. HLADKOVA · PORTFOLIO</div>
+          <div class="c small">Le Locle · NE</div>
+          <div class="c small" id="date"></div>
+          <div class="dash"></div>
+          <div class="r"><span data-t="item">1 × page demandée</span><span>?.??</span></div>
+          <div class="r"><span data-t="stock">Stock disponible</span><span>0</span></div>
+          <div class="r"><span data-t="disc">Remise</span><span>100%</span></div>
+          <div class="r"><span data-t="tva">TVA</span><span>0.00</span></div>
+          <div class="dash"></div>
+          <div class="r total"><span>TOTAL</span><span>404</span></div>
+          <div class="dash"></div>
+          <div class="c" data-t="thanks">Merci de votre visite !</div>
+          <div class="barcode"></div>
+          <div class="c small">N° 000404 · CHF</div>
+          <div class="stamp" data-t="stamp">Introuvable</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+<script>
+const T = {
+  fr: { eyebrow: "Erreur 404", title: "Cette page n'est pas au bilan.", lead: "J'ai vérifié deux fois, comme pour une écriture comptable : cette adresse n'existe pas ou a changé. Votre visite, elle, compte quand même.", home: "Retour à l'accueil", contact: "Me contacter", item: "1 × page demandée", stock: "Stock disponible", disc: "Remise", tva: "TVA", thanks: "Merci de votre visite !", stamp: "Introuvable" },
+  en: { eyebrow: "Error 404", title: "This page isn't on the balance sheet.", lead: "I double-checked, like a bookkeeping entry: this address doesn't exist or has moved. Your visit still counts, though.", home: "Back to home", contact: "Contact me", item: "1 × requested page", stock: "In stock", disc: "Discount", tva: "VAT", thanks: "Thank you for your visit!", stamp: "Not found" },
+  de: { eyebrow: "Fehler 404", title: "Diese Seite steht nicht in der Bilanz.", lead: "Ich habe zweimal nachgeprüft, wie bei einer Buchung: Diese Adresse existiert nicht oder hat sich geändert. Ihr Besuch zählt trotzdem.", home: "Zur Startseite", contact: "Kontakt", item: "1 × gesuchte Seite", stock: "Lagerbestand", disc: "Rabatt", tva: "MWST", thanks: "Danke für Ihren Besuch!", stamp: "Nicht gefunden" },
+  uk: { eyebrow: "Помилка 404", title: "Цієї сторінки немає в балансі.", lead: "Я перевірила двічі, як бухгалтерське проведення: такої адреси не існує або вона змінилася. Але ваш візит усе одно враховано.", home: "На головну", contact: "Зв'язатися зі мною", item: "1 × запитана сторінка", stock: "На складі", disc: "Знижка", tva: "ПДВ", thanks: "Дякуємо за візит!", stamp: "Не знайдено" },
+  ru: { eyebrow: "Ошибка 404", title: "Этой страницы нет в балансе.", lead: "Я проверила дважды, как бухгалтерскую проводку: такого адреса не существует или он изменился. Но ваш визит всё равно учтён.", home: "На главную", contact: "Связаться со мной", item: "1 × запрошенная страница", stock: "На складе", disc: "Скидка", tva: "НДС", thanks: "Спасибо за визит!", stamp: "Не найдено" }
+};
+const LOCALE = { fr: "fr-CH", en: "en-GB", de: "de-CH", uk: "uk-UA", ru: "ru-RU" };
+function setLang(l, remember) {
+  if (!T[l]) l = "en";
+  document.querySelectorAll("[data-t]").forEach(el => { el.textContent = T[l][el.dataset.t]; });
+  document.documentElement.lang = l;
+  document.title = "404 — Yevheniia Hladkova";
+  document.querySelectorAll(".lang button").forEach(b => b.classList.toggle("active", b.dataset.lang === l));
+  document.getElementById("date").textContent = new Date().toLocaleString(LOCALE[l], { dateStyle: "short", timeStyle: "short" });
+  if (remember) { try { localStorage.setItem("lang", l); } catch (e) {} }
+}
+document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang, true)));
+let saved = null; try { saved = localStorage.getItem("lang"); } catch (e) {}
+let start = T[saved] ? saved : null;
+if (!start) {
+  start = "en";
+  for (const x of (navigator.languages || [navigator.language || ""])) { const c = x.toLowerCase().slice(0, 2); if (T[c]) { start = c; break; } }
+}
+setLang(start, false);
+</script>
+</body>
+</html>
